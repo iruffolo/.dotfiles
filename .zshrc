@@ -134,6 +134,9 @@ alias pacman="sudo pacman"
 
 alias ip='ip --color=auto'
 
+alias mntgpu='sshfs -o reconnect sickkids:/home/iruffolo/dev ~/dev/gpu2'
+alias umntgpu='fusermount3 -u ~/dev/gpu2'
+
 eval "$(direnv hook zsh)"
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
