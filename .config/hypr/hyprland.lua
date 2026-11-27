@@ -316,7 +316,7 @@ hl.window_rule({ name = "kitty-opacity", match = { class = "kitty" }, opacity = 
 hl.window_rule({ name = "float-pavucontrol", match = { class = "org.pulseaudio.pavucontrol" }, float = true })
 hl.window_rule({ name = "float-blueman", match = { class = "blueman-manager" }, float = true })
 
-hl.window_rule({ name = "slack-ws5", match = { class = "Slack" }, workspace = "5 silent" })
+hl.window_rule({ name = "slack-ws5", match = { class = "^[Ss]lack$" }, workspace = "5 silent" })
 hl.window_rule({ name = "signal-ws5", match = { class = "signal" }, workspace = "5 silent" })
 hl.window_rule({ name = "steam-ws4", match = { class = "steam" }, workspace = "4 silent" })
 
